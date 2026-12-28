@@ -9,12 +9,12 @@
 ###
 
 <div align="center">
-  <img src="https://spotify-recently-played-readme.vercel.app/api?count=5" alt="Spotify recently played"  />
+  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=nqni01r63bmcg0hr5q5fqmhnb&count=5&theme=dracula" alt="Spotify recently played" />
 </div>
 
 ###
 
-<h6 align="left">A Full-Stack Web Developer and an Informatics student at Universitas Sebelas April. I enjoy turning ideas into code and building efficient web applications.</h6>
+<h6 align="left">A Software Engineer and an Informatics student at Universitas Sebelas April. I enjoy turning ideas into code and building efficient software.</h6>
 
 ###
 
@@ -22,7 +22,7 @@
 
 ###
 
-<h4 align="left">"👋 Hi, I'm a Full-Stack Web Developer!<br>📚 I'm currently studying Informatics at Sebelas April University in Sumedang.<br>✨ This repository is where I document my journey of learning and experimenting with various technologies."</h4>
+<h4 align="left">"👋 Hi, I'm a Software Engineer!<br>📚 I'm currently studying Informatics at Universitas Sebelas April in Sumedang.<br>✨ This repository is where I document my journey of learning and experimenting with various technologies."</h4>
 
 ###
 
@@ -53,26 +53,4 @@
   <img width="12" />
   <img src="https://cdn.simpleicons.org/gnubash/4EAA25" height="40" alt="bash logo"  />
   <img width="12" />
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/git/F05032" height="40" alt="git logo"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=endisuwandii&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=endisuwandii&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=endisuwandii&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://github-profile-trophy.vercel.app?username=endisuwandii&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-</div>
-
-###
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/endisuwandii/endisuwandii/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/endisuwandii/endisuwandii/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/endisuwandii/endisuwandii/output/pacman-contribution-graph.svg">
-</picture>
-
-###
+  <img src="
